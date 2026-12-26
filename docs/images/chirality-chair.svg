@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img"><title>A chair and its mirror image</title><rect width="640" height="380" fill="#fff"/><g stroke="#5b3a22" stroke-width="3" stroke-linejoin="round">
+<path d="M60 40 L78 34 L78 190 L60 196Z" fill="#a8703f"/>
+<path d="M150 62 L166 57 L166 170 L150 175Z" fill="#a8703f"/>
+<path d="M78 48 L150 70 L150 92 L78 72Z" fill="#c98d56"/>
+<path d="M78 92 L150 112 L150 134 L78 116Z" fill="#c98d56"/>
+<path d="M60 196 L160 166 L236 196 L134 232Z" fill="#dba56d"/>
+<path d="M60 196 L134 232 L134 248 L60 212Z" fill="#b97d49"/>
+<path d="M134 232 L236 196 L236 212 L134 248Z" fill="#c98d56"/>
+<path d="M60 212 L76 220 L76 312 L60 304Z" fill="#a8703f"/>
+<path d="M122 242 L134 248 L146 244 L146 340 L134 346 L122 340Z" fill="#a8703f"/>
+<path d="M222 217 L236 212 L236 304 L222 310Z" fill="#a8703f"/>
+<path d="M156 240 L168 236 L168 286 L156 290Z" fill="#8c5c33"/>
+</g><path d="M320 24V356" stroke="#4fb8c9" stroke-width="5" stroke-dasharray="12 9"/><g transform="translate(640 0) scale(-1 1)"><g stroke="#5b3a22" stroke-width="3" stroke-linejoin="round">
+<path d="M60 40 L78 34 L78 190 L60 196Z" fill="#a8703f"/>
+<path d="M150 62 L166 57 L166 170 L150 175Z" fill="#a8703f"/>
+<path d="M78 48 L150 70 L150 92 L78 72Z" fill="#c98d56"/>
+<path d="M78 92 L150 112 L150 134 L78 116Z" fill="#c98d56"/>
+<path d="M60 196 L160 166 L236 196 L134 232Z" fill="#dba56d"/>
+<path d="M60 196 L134 232 L134 248 L60 212Z" fill="#b97d49"/>
+<path d="M134 232 L236 196 L236 212 L134 248Z" fill="#c98d56"/>
+<path d="M60 212 L76 220 L76 312 L60 304Z" fill="#a8703f"/>
+<path d="M122 242 L134 248 L146 244 L146 340 L134 346 L122 340Z" fill="#a8703f"/>
+<path d="M222 217 L236 212 L236 304 L222 310Z" fill="#a8703f"/>
+<path d="M156 240 L168 236 L168 286 L156 290Z" fill="#8c5c33"/>
+</g></g></svg>
